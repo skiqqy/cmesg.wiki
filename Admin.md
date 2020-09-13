@@ -1,6 +1,6 @@
 # What is the Admin
 
-For cmesg, the Admin is a __single__ user, who interacts directly with the server, on a seperate port, allowing privileged instructions, that often interact directly with the server. In ways such as, adjusting memory usage, force freeing memory, expanding server size etc, as well as kicking users etc. This is only a small selection of what the Admin can do, please not this Admin is different from the "Group Admin" that will be introduced in later versions.
+For cmesg, the Admin is a __single__ user, who interacts directly with the server, on a seperate port, allowing privileged instructions, that often interact directly with the server. In ways such as, adjusting memory usage, force freeing memory, expanding server size etc, as well as kicking users etc. This is only a small selection of what the Admin can do, please note this Admin is different from the "Group Admin" that will be introduced in later versions.
 
 # Configuring
 
